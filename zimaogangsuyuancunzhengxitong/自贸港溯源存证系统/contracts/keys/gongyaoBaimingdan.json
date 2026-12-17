@@ -1,0 +1,38 @@
+{
+  "gongyingshang": {
+    "juese": "gongyingshang",
+    "mingcheng": "海外供应商",
+    "qiye": "澳大利亚 NaturGold 乳业有限公司",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAL3YuudrnJP9fQRnvQGaiQLhu8v3ZLAfKSW9FraZEDxo=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "chuchang_beian",
+      "zhuangchuan_qiyun",
+      "danzheng_cunzheng"
+    ],
+    "gengxinShijian": 1795678636420
+  },
+  "wuliu": {
+    "juese": "wuliu",
+    "mingcheng": "保税物流仓",
+    "qiye": "海口综保区国际物流有限公司",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAmFUPNMabugXqYWOmoCUaeun6/luY6ZJfKFqWEJQpLn8=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "daogang_ruqu",
+      "baoshui_ruku",
+      "danzheng_cunzheng"
+    ],
+    "gengxinShijian": 1795678636420
+  },
+  "haiguan": {
+    "juese": "haiguan",
+    "mingcheng": "自贸港海关",
+    "qiye": "海口海关驻综保区办事处",
+    "gongyao": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAsQ1BrlFB/54obrdEbCaj6Z9PEAqJJ1zOZQ/iX+y2LOc=\n-----END PUBLIC KEY-----\n",
+    "yunxuHuanjie": [
+      "haiguan_chayan",
+      "haiguan_fangxing",
+      "danzheng_cunzheng"
+    ],
+    "gengxinShijian": 1795678636420
+  }
+}

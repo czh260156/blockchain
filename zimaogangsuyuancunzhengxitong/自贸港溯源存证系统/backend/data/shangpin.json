@@ -1,0 +1,54 @@
+[
+  {
+    "shangpinBianma": "SP-20261126-0001",
+    "suyuanMa": "FTP-20261126-0001",
+    "mingcheng": "澳洲进口成人奶粉",
+    "pinpai": "NaturGold",
+    "guige": "900g/罐 × 6",
+    "pici": "AU20261101",
+    "yuanchandi": "澳大利亚",
+    "fenlei": "进口乳制品",
+    "chuangjianJuese": "gongyingshang",
+    "beizhu": "整柜 1200 箱，冷链运输",
+    "chuangjianShijian": 1795675343807
+  },
+  {
+    "shangpinBianma": "SP-20261126-0002",
+    "suyuanMa": "FTP-20261126-0002",
+    "mingcheng": "新西兰麦卢卡蜂蜜",
+    "pinpai": "ManukaPure",
+    "guige": "250g/瓶 × 12",
+    "pici": "NZ20261028",
+    "yuanchandi": "新西兰",
+    "fenlei": "进口食品",
+    "chuangjianJuese": "gongyingshang",
+    "beizhu": "UMF 10+，需恒温避光",
+    "chuangjianShijian": 1795675343822
+  },
+  {
+    "shangpinBianma": "SP-20261126-0003",
+    "suyuanMa": "FTP-20261126-0003",
+    "mingcheng": "法国波尔多干红葡萄酒",
+    "pinpai": "Château Lumière",
+    "guige": "750ml/瓶 × 6",
+    "pici": "FR20260915",
+    "yuanchandi": "法国",
+    "fenlei": "进口酒类",
+    "chuangjianJuese": "gongyingshang",
+    "beizhu": "AOC 认证，酒精度 13.5%",
+    "chuangjianShijian": 1795675343830
+  },
+  {
+    "shangpinBianma": "SP-20261126-0004",
+    "suyuanMa": "FTP-20261126-0004",
+    "mingcheng": "日本进口婴幼儿纸尿裤",
+    "pinpai": "MamCare",
+    "guige": "L 码 54 片/包",
+    "pici": "JP20261120",
+    "yuanchandi": "日本",
+    "fenlei": "进口母婴用品",
+    "chuangjianJuese": "wuliu",
+    "beizhu": "新到港商品，尚未开始备案",
+    "chuangjianShijian": 1795675343836
+  }
+]
